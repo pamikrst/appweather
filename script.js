@@ -1,4 +1,4 @@
-const apiKey = "cea14ad8b1164ab1ade62638251307";
+const apiKey = "YOUR_API_KEY"
 const city = "Bekasi"
 
 function getIconEmoji(code, isNight) {
